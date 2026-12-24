@@ -1,0 +1,212 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+
+\geometry{margin=2.5cm}
+
+\title{\textbf{Progression Slop Games}\\
+\large The Mathematics of Endless Grinding}
+
+\author{Game Design Analysis}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+Progression Slop Games are video games
+designed around repetitive gameplay loops,
+constant upgrades, and artificial progression.
+
+The main objective is to keep the player
+engaged through increasingly large numbers
+and frequent rewards.
+
+\section{The Core Gameplay Loop}
+
+The fundamental gameplay loop is:
+
+\[
+\boxed{
+\text{Play}
+\rightarrow
+\text{Earn}
+\rightarrow
+\text{Upgrade}
+\rightarrow
+\text{Repeat}
+}
+\]
+
+This cycle continues indefinitely.
+
+\section{Exponential Progression}
+
+Player power often increases exponentially:
+
+\[
+P(n) = P_0(1+r)^n
+\]
+
+where:
+
+\begin{itemize}
+    \item $P(n)$ = player power after $n$ upgrades
+    \item $P_0$ = initial player power
+    \item $r$ = upgrade multiplier
+    \item $n$ = number of upgrades
+\end{itemize}
+
+For example:
+
+\[
+P_0 = 10, \quad r = 0.25
+\]
+
+After 20 upgrades:
+
+\[
+P(20) = 10(1.25)^{20}
+\]
+
+\[
+P(20) \approx 867.36
+\]
+
+\section{Artificial Difficulty}
+
+Enemy difficulty scales alongside
+player progression.
+
+\[
+D(n) = D_0(1+s)^n
+\]
+
+where $s$ represents the enemy scaling rate.
+
+If:
+
+\[
+s \approx r
+\]
+
+then the player's relative power
+remains approximately constant.
+
+Thus:
+
+\[
+\boxed{
+\text{More Progress}
+\neq
+\text{More Gameplay Depth}
+}
+\]
+
+\section{The Infinite Grind}
+
+The total grinding time can be modeled as:
+
+\[
+T = \sum_{i=1}^{N} t_i
+\]
+
+If each upgrade requires increasingly
+more time:
+
+\[
+t_i = t_0 q^{i-1}
+\]
+
+then:
+
+\[
+T =
+t_0 \frac{q^N-1}{q-1}
+\]
+
+for $q>1$.
+
+This explains why later upgrades
+can require significantly more grinding.
+
+\section{The Dopamine Loop}
+
+A simplified reward cycle is:
+
+\[
+\text{Action}
+\rightarrow
+\text{Reward}
+\rightarrow
+\text{Anticipation}
+\rightarrow
+\text{Action}
+\]
+
+Common mechanics include:
+
+\begin{itemize}
+    \item Daily rewards
+    \item Loot boxes
+    \item Prestige systems
+    \item Rebirth mechanics
+    \item Exponential upgrades
+    \item AFK farming
+    \item Artificial milestones
+\end{itemize}
+
+\section{The Slop Equation}
+
+We introduce a humorous metric:
+
+\[
+\boxed{
+S =
+\frac{G \cdot R \cdot A}
+{M + C + 1}
+}
+\]
+
+where:
+
+\begin{itemize}
+    \item $S$ = Slop Index
+    \item $G$ = Grinding intensity
+    \item $R$ = Repetitiveness
+    \item $A$ = Artificial progression
+    \item $M$ = Meaningful mechanics
+    \item $C$ = Gameplay complexity
+\end{itemize}
+
+A higher value of $S$ indicates
+a more repetitive progression system.
+
+\section{Conclusion}
+
+Progression Slop Games demonstrate how
+simple gameplay mechanics can be extended
+through exponential scaling,
+repetitive rewards, and artificial goals.
+
+The player may become significantly
+stronger numerically without experiencing
+meaningful changes in gameplay.
+
+\[
+\boxed{
+\text{Number Go Up}
+\Rightarrow
+\text{Brain Happy}
+}
+\]
+
+\end{document}
