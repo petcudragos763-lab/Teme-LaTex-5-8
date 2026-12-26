@@ -1,0 +1,49 @@
+\babel@toc {romanian}{}\relax 
+\contentsline {section}{\numberline {1}Introducere}{3}{}%
+\contentsline {section}{\numberline {2}Copilăria și educația}{3}{}%
+\contentsline {subsection}{\numberline {2.1}Studiile}{3}{}%
+\contentsline {subsection}{\numberline {2.2}Primele activități politice}{4}{}%
+\contentsline {section}{\numberline {3}Rusia la începutul secolului XX}{4}{}%
+\contentsline {subsection}{\numberline {3.1}Regimul țarist}{4}{}%
+\contentsline {subsection}{\numberline {3.2}Problemele societății}{4}{}%
+\contentsline {section}{\numberline {4}Bogdanov și mișcarea bolșevică}{4}{}%
+\contentsline {subsection}{\numberline {4.1}Colaborarea cu Lenin}{5}{}%
+\contentsline {subsection}{\numberline {4.2}Importanța lui Bogdanov}{5}{}%
+\contentsline {section}{\numberline {5}Rivalitatea dintre Bogdanov și Lenin}{5}{}%
+\contentsline {subsection}{\numberline {5.1}Diferențele filosofice}{5}{}%
+\contentsline {subsection}{\numberline {5.2}Criticile lui Lenin}{5}{}%
+\contentsline {subsection}{\numberline {5.3}Despărțirea politică}{5}{}%
+\contentsline {section}{\numberline {6}Ideile filosofice ale lui Bogdanov}{6}{}%
+\contentsline {subsection}{\numberline {6.1}Empiriomonismul}{6}{}%
+\contentsline {subsection}{\numberline {6.2}Tectologia}{6}{}%
+\contentsline {section}{\numberline {7}Bogdanov și literatura science-fiction}{6}{}%
+\contentsline {subsection}{\numberline {7.1}Romanul Steaua Roșie}{7}{}%
+\contentsline {subsection}{\numberline {7.2}Societatea de pe Marte}{7}{}%
+\contentsline {section}{\numberline {8}Tehnologiile imaginate în Steaua Roșie}{7}{}%
+\contentsline {subsection}{\numberline {8.1}Automatizarea}{7}{}%
+\contentsline {subsection}{\numberline {8.2}Organizarea informației}{7}{}%
+\contentsline {subsection}{\numberline {8.3}Energia și tehnologia}{7}{}%
+\contentsline {subsection}{\numberline {8.4}Importanța romanului}{8}{}%
+\contentsline {section}{\numberline {9}Bogdanov și medicina}{8}{}%
+\contentsline {subsection}{\numberline {9.1}Interesul pentru sânge}{8}{}%
+\contentsline {subsection}{\numberline {9.2}Ipoteza întineririi}{8}{}%
+\contentsline {section}{\numberline {10}Institutul de Transfuzii de Sânge}{9}{}%
+\contentsline {subsection}{\numberline {10.1}Obiectivele cercetărilor}{9}{}%
+\contentsline {subsection}{\numberline {10.2}Limitele medicinei din epocă}{9}{}%
+\contentsline {section}{\numberline {11}Experimentele asupra propriei persoane}{9}{}%
+\contentsline {subsection}{\numberline {11.1}Convingerile sale}{9}{}%
+\contentsline {subsection}{\numberline {11.2}Riscurile experimentelor}{10}{}%
+\contentsline {section}{\numberline {12}Moartea lui Alexandr Bogdanov}{10}{}%
+\contentsline {subsection}{\numberline {12.1}Cauza morții}{10}{}%
+\contentsline {subsection}{\numberline {12.2}Paradoxul final}{10}{}%
+\contentsline {section}{\numberline {13}Bogdanov și etica cercetării}{10}{}%
+\contentsline {subsection}{\numberline {13.1}Curajul și riscul}{10}{}%
+\contentsline {subsection}{\numberline {13.2}Cercetarea modernă}{11}{}%
+\contentsline {section}{\numberline {14}Moștenirea intelectuală}{11}{}%
+\contentsline {subsection}{\numberline {14.1}În politică}{11}{}%
+\contentsline {subsection}{\numberline {14.2}În filosofie}{11}{}%
+\contentsline {subsection}{\numberline {14.3}În literatură}{11}{}%
+\contentsline {subsection}{\numberline {14.4}În medicină}{11}{}%
+\contentsline {section}{\numberline {15}Cronologie}{12}{}%
+\contentsline {section}{\numberline {16}Concluzie}{12}{}%
+\contentsline {section}{\numberline {17}Bibliografie orientativă}{12}{}%
